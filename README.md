@@ -79,6 +79,16 @@ Notes and experiments:
 - Shipped a policy-aware RAG chatbot that answers in under a second.
 - Taught an 8-week NLP course to 20+ students.
 
+## Activity
+
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph of the past year." width="820"/>
+</p>
+
+<p align="center">
+  <img src="./metrics.plugin.achievements.svg" alt="GitHub achievements." width="820"/>
+</p>
+
 ## Find me
 
 <p align="left">
