@@ -74,5 +74,3 @@ and [llama.cpp](https://github.com/ggml-org/llama.cpp), building a small engine 
 ## Activity
 
 <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph of the past year." width="100%"/>
-
-<img src="./metrics.plugin.achievements.svg" alt="GitHub achievements." width="100%"/>
