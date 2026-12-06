@@ -5,6 +5,45 @@ stack into inference serving.
 
 [Portfolio](https://arushk.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/arush-karnatak-894bb52a1/) · [X](https://x.com/Kcodess) · [Email](mailto:arushkarnatak1881@gmail.com)
 
+## Open source
+
+I work mostly on LLM serving and the infrastructure around it: gateways, KV-cache-aware
+routing, and the controllers that run training and inference on Kubernetes.
+
+<!-- OSS:START -->
+**5 merged and 6 open pull requests, plus 34 issues, across 14 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
+
+| Project | Pull request | Status |
+|---|---|---|
+| [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [Sort ext auth headersToAdd keys](https://github.com/kgateway-dev/kgateway/pull/15177) | In review |
+| [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 6 | [Open file:///C:/ and file://localhost/ URIs](https://github.com/gemaraproj/go-gemara/pull/169) | In review |
+| [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 6 | [Fix readme conversion examples and cue module version](https://github.com/gemaraproj/go-gemara/pull/168) | In review |
+| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 203 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Count active async video jobs in least-request and requestsInflight (T1 of #3652)](https://github.com/vllm-project/aibrix/pull/3705) | In review |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Match chat text parts like the same string in prefix-cache routing](https://github.com/vllm-project/aibrix/pull/3659) | In review |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Disable ext_proc on Envoy direct_response routes (/healthz, catch-all)](https://github.com/vllm-project/aibrix/pull/3656) | Merged |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Build the gateway-plugins package, not main.go alone, in the Makefile](https://github.com/vllm-project/aibrix/pull/3655) | Merged |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Add a smoke test for the standalone docker compose stack](https://github.com/vllm-project/aibrix/pull/3638) | Merged |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Run metadata-service via its image entrypoint in standalone compose](https://github.com/vllm-project/aibrix/pull/3627) | Merged |
+
+[All 11 pull requests →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=pullrequests)
+
+| Project | Issue | Status |
+|---|---|---|
+| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 503 | [Drop extra allocations in TokensToKVBlockKeys](https://github.com/llm-d/llm-d-router/issues/5005) | Open |
+| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 503 | [Guard the trace logs on the evict path with Enabled()](https://github.com/llm-d/llm-d-router/issues/5004) | Open |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Every async POST /v1/videos returns 503 in standalone (local) mode, because static…](https://github.com/vllm-project/aibrix/issues/3764) | Open |
+| [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) · ★ 23.5k | [ai gateway appends acp tool_call_update rawInput as another TOOL_CALL_ARGS delta, so the…](https://github.com/jaegertracing/jaeger/issues/10361) | Open |
+| [kubeflow/trainer](https://github.com/kubeflow/trainer) · ★ 2.3k | [model initializer: huggingface allow_patterns skip chat_template.jinja, so recent chat…](https://github.com/kubeflow/trainer/issues/4595) | Open |
+| [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [ext auth: httpService headersToAdd is translated in random map order, so identical input…](https://github.com/kgateway-dev/kgateway/issues/15176) | Open |
+| [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [URLRewrite with replacePrefixMatch "/" builds an unescaped regex from the path prefix](https://github.com/kgateway-dev/kgateway/issues/15175) | Open |
+| [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 6 | [OSCAL catalog export uses the group description as the group title](https://github.com/gemaraproj/go-gemara/issues/170) | Open |
+| [vllm-project/vllm](https://github.com/vllm-project/vllm) · ★ 98.3k | [kv event pub and replay ports collide across dp ranks when they are closer than the dp…](https://github.com/vllm-project/vllm/issues/72190) | Open |
+| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 503 | [vllm eagle/mtp lookahead hashing: lookahead_token_ids is dropped, so mm prompts miss and…](https://github.com/llm-d/llm-d-router/issues/5003) | Open |
+
+[All 34 issues →](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=issues)
+<!-- OSS:END -->
+
 ## Projects
 
 **[Graphsight](https://github.com/Kcodess2807/graphsight)**: project memory for coding agents.
@@ -28,24 +67,6 @@ room with four AI colleagues that ends in a scorecard quoting your own words.
 | [PADHO](https://github.com/Kcodess2807/PADHO) | Hierarchical agent orchestration with RAG, in plain Python with no framework. |
 | [venvctl](https://github.com/Kcodess2807/venvctl) | Single-binary Windows CLI for Python virtual environments across PowerShell, CMD and Git Bash. Go. |
 | [ReAct-CLI](https://github.com/Kcodess2807/ReaAct-CLI) | A small command-line ReAct loop: reason, act, observe. |
-
-## Open source
-
-**[vllm-project/aibrix](https://github.com/vllm-project/aibrix)**, the control plane for serving vLLM at scale:
-
-| PR | Status |
-|---|---|
-| [Add a CI smoke test for the standalone docker compose stack](https://github.com/vllm-project/aibrix/pull/3638) | Merged |
-| [Run metadata-service via its image entrypoint in standalone compose](https://github.com/vllm-project/aibrix/pull/3627) | Merged |
-| [Skip ext_proc on non-inference routes in the local and standalone Envoy configs](https://github.com/vllm-project/aibrix/pull/3534) | Merged |
-| [Disable ext_proc on Envoy direct_response routes](https://github.com/vllm-project/aibrix/pull/3656) | Open |
-| [Build the gateway-plugins package, not main.go alone](https://github.com/vllm-project/aibrix/pull/3655) | Open |
-
-Bug reports: prefix-cache routing misses in [aibrix](https://github.com/vllm-project/aibrix/issues/3657),
-[cross-delivered replies](https://github.com/fetchai/uAgents/issues/976) and an
-[unbounded pre-auth read](https://github.com/fetchai/uAgents/issues/977) in fetchai/uAgents,
-a deny-mime filter bypass in [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei/issues/8306),
-and a sync checkpoint regression in [archestra](https://github.com/archestra-ai/archestra/issues/11122).
 
 ## Currently learning: inference
 
