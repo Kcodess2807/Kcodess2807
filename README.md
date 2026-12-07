@@ -11,14 +11,14 @@ I work mostly on LLM serving and the infrastructure around it: gateways, KV-cach
 routing, and the controllers that run training and inference on Kubernetes.
 
 <!-- OSS:START -->
-**5 merged and 6 open pull requests, plus 34 issues, across 14 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
+**5 merged and 6 open pull requests, plus 37 issues, across 17 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
 
 | Project | Pull request | Status |
 |---|---|---|
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [Sort ext auth headersToAdd keys](https://github.com/kgateway-dev/kgateway/pull/15177) | In review |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 6 | [Open file:///C:/ and file://localhost/ URIs](https://github.com/gemaraproj/go-gemara/pull/169) | In review |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 6 | [Fix readme conversion examples and cue module version](https://github.com/gemaraproj/go-gemara/pull/168) | In review |
-| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 203 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
+| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 207 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Count active async video jobs in least-request and requestsInflight (T1 of #3652)](https://github.com/vllm-project/aibrix/pull/3705) | In review |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Match chat text parts like the same string in prefix-cache routing](https://github.com/vllm-project/aibrix/pull/3659) | In review |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Disable ext_proc on Envoy direct_response routes (/healthz, catch-all)](https://github.com/vllm-project/aibrix/pull/3656) | Merged |
@@ -30,6 +30,9 @@ routing, and the controllers that run training and inference on Kubernetes.
 
 | Project | Issue | Status |
 |---|---|---|
+| [kubernetes-sigs/gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) · ★ 811 | [A request body over 10 MiB fails the ext_proc stream instead of returning 413](https://github.com/kubernetes-sigs/gateway-api-inference-extension/issues/3101) | Open |
+| [kubeflow/sdk](https://github.com/kubeflow/sdk) · ★ 165 | [update_trainjob_status drops the final report when it comes within 5s of the last one, so…](https://github.com/kubeflow/sdk/issues/1027) | Open |
+| [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) · ★ 8.6k | [ext-proc epp ignores RequestTrailers, so a request with trailers is never routed in…](https://github.com/ai-dynamo/dynamo/issues/20164) | Open |
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 503 | [Drop extra allocations in TokensToKVBlockKeys](https://github.com/llm-d/llm-d-router/issues/5005) | Open |
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 503 | [Guard the trace logs on the evict path with Enabled()](https://github.com/llm-d/llm-d-router/issues/5004) | Open |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Every async POST /v1/videos returns 503 in standalone (local) mode, because static…](https://github.com/vllm-project/aibrix/issues/3764) | Open |
@@ -37,11 +40,8 @@ routing, and the controllers that run training and inference on Kubernetes.
 | [kubeflow/trainer](https://github.com/kubeflow/trainer) · ★ 2.3k | [model initializer: huggingface allow_patterns skip chat_template.jinja, so recent chat…](https://github.com/kubeflow/trainer/issues/4595) | Open |
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [ext auth: httpService headersToAdd is translated in random map order, so identical input…](https://github.com/kgateway-dev/kgateway/issues/15176) | Open |
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [URLRewrite with replacePrefixMatch "/" builds an unescaped regex from the path prefix](https://github.com/kgateway-dev/kgateway/issues/15175) | Open |
-| [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 6 | [OSCAL catalog export uses the group description as the group title](https://github.com/gemaraproj/go-gemara/issues/170) | Open |
-| [vllm-project/vllm](https://github.com/vllm-project/vllm) · ★ 98.3k | [kv event pub and replay ports collide across dp ranks when they are closer than the dp…](https://github.com/vllm-project/vllm/issues/72190) | Open |
-| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 503 | [vllm eagle/mtp lookahead hashing: lookahead_token_ids is dropped, so mm prompts miss and…](https://github.com/llm-d/llm-d-router/issues/5003) | Open |
 
-[All 34 issues →](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=issues)
+[All 37 issues →](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=issues)
 <!-- OSS:END -->
 
 ## Projects
