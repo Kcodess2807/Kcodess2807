@@ -18,7 +18,7 @@ routing, and the controllers that run training and inference on Kubernetes.
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [Sort ext auth headersToAdd keys](https://github.com/kgateway-dev/kgateway/pull/15177) | Merged |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 6 | [Open file:///C:/ and file://localhost/ URIs](https://github.com/gemaraproj/go-gemara/pull/169) | In review |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 6 | [Fix readme conversion examples and cue module version](https://github.com/gemaraproj/go-gemara/pull/168) | In review |
-| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 211 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
+| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 216 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Count active async video jobs in least-request and requestsInflight (T1 of #3652)](https://github.com/vllm-project/aibrix/pull/3705) | In review |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Match chat text parts like the same string in prefix-cache routing](https://github.com/vllm-project/aibrix/pull/3659) | In review |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Disable ext_proc on Envoy direct_response routes (/healthz, catch-all)](https://github.com/vllm-project/aibrix/pull/3656) | Merged |
@@ -30,11 +30,11 @@ routing, and the controllers that run training and inference on Kubernetes.
 
 | Project | Issue | Status |
 |---|---|---|
-| [kubernetes-sigs/gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) · ★ 813 | [A request body over 10 MiB fails the ext_proc stream instead of returning 413](https://github.com/kubernetes-sigs/gateway-api-inference-extension/issues/3101) | Open |
+| [kubernetes-sigs/gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) · ★ 814 | [A request body over 10 MiB fails the ext_proc stream instead of returning 413](https://github.com/kubernetes-sigs/gateway-api-inference-extension/issues/3101) | Open |
 | [kubeflow/sdk](https://github.com/kubeflow/sdk) · ★ 167 | [update_trainjob_status drops the final report when it comes within 5s of the last one, so…](https://github.com/kubeflow/sdk/issues/1027) | Open |
 | [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) · ★ 8.6k | [ext-proc epp ignores RequestTrailers, so a request with trailers is never routed in…](https://github.com/ai-dynamo/dynamo/issues/20164) | Open |
-| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 503 | [Drop extra allocations in TokensToKVBlockKeys](https://github.com/llm-d/llm-d-router/issues/5005) | Open |
-| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 503 | [Guard the trace logs on the evict path with Enabled()](https://github.com/llm-d/llm-d-router/issues/5004) | Open |
+| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 504 | [Drop extra allocations in TokensToKVBlockKeys](https://github.com/llm-d/llm-d-router/issues/5005) | Open |
+| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 504 | [Guard the trace logs on the evict path with Enabled()](https://github.com/llm-d/llm-d-router/issues/5004) | Open |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Every async POST /v1/videos returns 503 in standalone (local) mode, because static…](https://github.com/vllm-project/aibrix/issues/3764) | Closed |
 | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) · ★ 23.5k | [ai gateway appends acp tool_call_update rawInput as another TOOL_CALL_ARGS delta, so the…](https://github.com/jaegertracing/jaeger/issues/10361) | Open |
 | [kubeflow/trainer](https://github.com/kubeflow/trainer) · ★ 2.3k | [model initializer: huggingface allow_patterns skip chat_template.jinja, so recent chat…](https://github.com/kubeflow/trainer/issues/4595) | Open |
