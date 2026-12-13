@@ -15,11 +15,11 @@ routing, and the controllers that run training and inference on Kubernetes.
 
 | Project | Pull request | Status |
 |---|---|---|
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Retry Envoy's local reply in the concurrent ModelAdapter e2e wait](https://github.com/vllm-project/aibrix/pull/3850) | In review |
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [Sort ext auth headersToAdd keys](https://github.com/kgateway-dev/kgateway/pull/15177) | Merged |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 7 | [Open file:///C:/ and file://localhost/ URIs](https://github.com/gemaraproj/go-gemara/pull/169) | In review |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 7 | [Fix readme conversion examples and cue module version](https://github.com/gemaraproj/go-gemara/pull/168) | In review |
-| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 231 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Match chat text parts like the same string in prefix-cache routing](https://github.com/vllm-project/aibrix/pull/3659) | In review |
+| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 232 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Disable ext_proc on Envoy direct_response routes (/healthz, catch-all)](https://github.com/vllm-project/aibrix/pull/3656) | Merged |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Build the gateway-plugins package, not main.go alone, in the Makefile](https://github.com/vllm-project/aibrix/pull/3655) | Merged |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Add a smoke test for the standalone docker compose stack](https://github.com/vllm-project/aibrix/pull/3638) | Merged |
@@ -28,7 +28,7 @@ routing, and the controllers that run training and inference on Kubernetes.
 
 | Project | Issue | Status |
 |---|---|---|
-| [kubernetes-sigs/gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) · ★ 815 | [A request body over 10 MiB fails the ext_proc stream instead of returning 413](https://github.com/kubernetes-sigs/gateway-api-inference-extension/issues/3101) | Open |
+| [kubernetes-sigs/gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) · ★ 816 | [A request body over 10 MiB fails the ext_proc stream instead of returning 413](https://github.com/kubernetes-sigs/gateway-api-inference-extension/issues/3101) | Open |
 | [kubeflow/sdk](https://github.com/kubeflow/sdk) · ★ 168 | [update_trainjob_status drops the final report when it comes within 5s of the last one, so…](https://github.com/kubeflow/sdk/issues/1027) | Open |
 | [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) · ★ 8.7k | [ext-proc epp ignores RequestTrailers, so a request with trailers is never routed in…](https://github.com/ai-dynamo/dynamo/issues/20164) | Open |
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 507 | [Drop extra allocations in TokensToKVBlockKeys](https://github.com/llm-d/llm-d-router/issues/5005) | Open |
