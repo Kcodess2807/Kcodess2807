@@ -11,35 +11,37 @@ I work mostly on LLM serving and the infrastructure around it: gateways, KV-cach
 routing, and the controllers that run training and inference on Kubernetes.
 
 <!-- OSS:START -->
-**6 merged and 4 open pull requests, plus 37 issues, across 17 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
+**7 merged and 6 open pull requests, plus 38 issues, across 19 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
 
 | Project | Pull request | Status |
 |---|---|---|
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Retry Envoy's local reply in the concurrent ModelAdapter e2e wait](https://github.com/vllm-project/aibrix/pull/3850) | In review |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 92 | [Key cached execution results by the runner they ran in](https://github.com/agentrail-co/software-factory/pull/154) | In review |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 92 | [Read .factory/ at the base revision in gate run --base](https://github.com/agentrail-co/software-factory/pull/153) | In review |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 92 | [Add factory doctor preflight diagnostics](https://github.com/agentrail-co/software-factory/pull/152) | In review |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.3k | [Retry Envoy's local reply in the concurrent ModelAdapter e2e wait](https://github.com/vllm-project/aibrix/pull/3850) | Merged |
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [Sort ext auth headersToAdd keys](https://github.com/kgateway-dev/kgateway/pull/15177) | Merged |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 7 | [Open file:///C:/ and file://localhost/ URIs](https://github.com/gemaraproj/go-gemara/pull/169) | In review |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 7 | [Fix readme conversion examples and cue module version](https://github.com/gemaraproj/go-gemara/pull/168) | In review |
-| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 233 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Disable ext_proc on Envoy direct_response routes (/healthz, catch-all)](https://github.com/vllm-project/aibrix/pull/3656) | Merged |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Build the gateway-plugins package, not main.go alone, in the Makefile](https://github.com/vllm-project/aibrix/pull/3655) | Merged |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Add a smoke test for the standalone docker compose stack](https://github.com/vllm-project/aibrix/pull/3638) | Merged |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Run metadata-service via its image entrypoint in standalone compose](https://github.com/vllm-project/aibrix/pull/3627) | Merged |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Skip ext_proc on non-inference routes in the local and standalone Envoy configs](https://github.com/vllm-project/aibrix/pull/3534) | Merged |
+| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 237 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.3k | [Disable ext_proc on Envoy direct_response routes (/healthz, catch-all)](https://github.com/vllm-project/aibrix/pull/3656) | Merged |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.3k | [Build the gateway-plugins package, not main.go alone, in the Makefile](https://github.com/vllm-project/aibrix/pull/3655) | Merged |
+
+[All 13 pull requests →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=pullrequests)
 
 | Project | Issue | Status |
 |---|---|---|
+| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 4.3k | [Site: every ardia.dev request waits ~0.3 s at the server via the Singapore edge, and…](https://github.com/ardia-browser/ardia/issues/10073) | Open |
 | [kubernetes-sigs/gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) · ★ 816 | [A request body over 10 MiB fails the ext_proc stream instead of returning 413](https://github.com/kubernetes-sigs/gateway-api-inference-extension/issues/3101) | Open |
-| [kubeflow/sdk](https://github.com/kubeflow/sdk) · ★ 168 | [update_trainjob_status drops the final report when it comes within 5s of the last one, so…](https://github.com/kubeflow/sdk/issues/1027) | Open |
+| [kubeflow/sdk](https://github.com/kubeflow/sdk) · ★ 170 | [update_trainjob_status drops the final report when it comes within 5s of the last one, so…](https://github.com/kubeflow/sdk/issues/1027) | Open |
 | [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) · ★ 8.7k | [ext-proc epp ignores RequestTrailers, so a request with trailers is never routed in…](https://github.com/ai-dynamo/dynamo/issues/20164) | Open |
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 509 | [Drop extra allocations in TokensToKVBlockKeys](https://github.com/llm-d/llm-d-router/issues/5005) | Open |
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) · ★ 509 | [Guard the trace logs on the evict path with Enabled()](https://github.com/llm-d/llm-d-router/issues/5004) | Resolved |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.2k | [Every async POST /v1/videos returns 503 in standalone (local) mode, because static…](https://github.com/vllm-project/aibrix/issues/3764) | Closed |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.3k | [Every async POST /v1/videos returns 503 in standalone (local) mode, because static…](https://github.com/vllm-project/aibrix/issues/3764) | Closed |
 | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) · ★ 23.5k | [ai gateway appends acp tool_call_update rawInput as another TOOL_CALL_ARGS delta, so the…](https://github.com/jaegertracing/jaeger/issues/10361) | Open |
 | [kubeflow/trainer](https://github.com/kubeflow/trainer) · ★ 2.3k | [model initializer: huggingface allow_patterns skip chat_template.jinja, so recent chat…](https://github.com/kubeflow/trainer/issues/4595) | Resolved |
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [ext auth: httpService headersToAdd is translated in random map order, so identical input…](https://github.com/kgateway-dev/kgateway/issues/15176) | Resolved |
-| [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [URLRewrite with replacePrefixMatch "/" builds an unescaped regex from the path prefix](https://github.com/kgateway-dev/kgateway/issues/15175) | Open |
 
-[All 37 issues →](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=issues)
+[All 38 issues →](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=issues)
 <!-- OSS:END -->
 
 ## Projects
