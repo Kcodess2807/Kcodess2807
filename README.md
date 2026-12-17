@@ -11,26 +11,26 @@ I work mostly on LLM serving and the infrastructure around it: gateways, KV-cach
 routing, and the controllers that run training and inference on Kubernetes.
 
 <!-- OSS:START -->
-**10 merged and 3 open pull requests, plus 38 issues, across 19 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
+**12 merged and 3 open pull requests, plus 38 issues, across 19 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
 
 | Project | Pull request | Status |
 |---|---|---|
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 98 | [Key cached execution results by the runner they ran in](https://github.com/agentrail-co/software-factory/pull/154) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 98 | [Read .factory/ at the base revision in gate run --base](https://github.com/agentrail-co/software-factory/pull/153) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 98 | [Add factory doctor preflight diagnostics](https://github.com/agentrail-co/software-factory/pull/152) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 100 | [Clamp an execution gate's timeout to what a timer can hold](https://github.com/agentrail-co/software-factory/pull/220) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 100 | [Listen for the scheduler's stop once, not once per idle poll](https://github.com/agentrail-co/software-factory/pull/219) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 100 | [Key cached execution results by the runner they ran in](https://github.com/agentrail-co/software-factory/pull/154) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 100 | [Read .factory/ at the base revision in gate run --base](https://github.com/agentrail-co/software-factory/pull/153) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 100 | [Add factory doctor preflight diagnostics](https://github.com/agentrail-co/software-factory/pull/152) | Merged |
 | [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.3k | [Retry Envoy's local reply in the concurrent ModelAdapter e2e wait](https://github.com/vllm-project/aibrix/pull/3850) | Merged |
 | [kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway) · ★ 5.8k | [Sort ext auth headersToAdd keys](https://github.com/kgateway-dev/kgateway/pull/15177) | Merged |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 7 | [Open file:///C:/ and file://localhost/ URIs](https://github.com/gemaraproj/go-gemara/pull/169) | In review |
 | [gemaraproj/go-gemara](https://github.com/gemaraproj/go-gemara) · ★ 7 | [Fix readme conversion examples and cue module version](https://github.com/gemaraproj/go-gemara/pull/168) | In review |
-| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 237 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.3k | [Disable ext_proc on Envoy direct_response routes (/healthz, catch-all)](https://github.com/vllm-project/aibrix/pull/3656) | Merged |
-| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) · ★ 5.3k | [Build the gateway-plugins package, not main.go alone, in the Makefile](https://github.com/vllm-project/aibrix/pull/3655) | Merged |
+| [ossf/oss-crs](https://github.com/ossf/oss-crs) · ★ 240 | [Follow a changed crs source.url in an existing checkout](https://github.com/ossf/oss-crs/pull/578) | In review |
 
-[All 13 pull requests →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=pullrequests)
+[All 15 pull requests →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=pullrequests)
 
 | Project | Issue | Status |
 |---|---|---|
-| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 4.4k | [Site: every ardia.dev request waits ~0.3 s at the server via the Singapore edge, and…](https://github.com/ardia-browser/ardia/issues/10073) | Open |
+| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 4.5k | [Site: every ardia.dev request waits ~0.3 s at the server via the Singapore edge, and…](https://github.com/ardia-browser/ardia/issues/10073) | Open |
 | [kubernetes-sigs/gateway-api-inference-extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) · ★ 816 | [A request body over 10 MiB fails the ext_proc stream instead of returning 413](https://github.com/kubernetes-sigs/gateway-api-inference-extension/issues/3101) | Open |
 | [kubeflow/sdk](https://github.com/kubeflow/sdk) · ★ 170 | [update_trainjob_status drops the final report when it comes within 5s of the last one, so…](https://github.com/kubeflow/sdk/issues/1027) | Open |
 | [ai-dynamo/dynamo](https://github.com/ai-dynamo/dynamo) · ★ 8.7k | [ext-proc epp ignores RequestTrailers, so a request with trailers is never routed in…](https://github.com/ai-dynamo/dynamo/issues/20164) | Open |
