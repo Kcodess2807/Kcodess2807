@@ -11,35 +11,35 @@ I work mostly on LLM serving and the infrastructure around it: gateways, KV-cach
 routing, and the controllers that run training and inference on Kubernetes.
 
 <!-- OSS:START -->
-**16 merged and 5 open pull requests, plus 48 issues, across 19 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
+**18 merged and 5 open pull requests, plus 48 issues, across 21 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
 
 | Project | Pull request | Status |
 |---|---|---|
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Read a change's files with one git cat-file --batch](https://github.com/agentrail-co/software-factory/pull/357) | In review |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Read one projection row for a run's view and the active list](https://github.com/agentrail-co/software-factory/pull/289) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Keep one timer handle per coordinator loop in factory up --agents](https://github.com/agentrail-co/software-factory/pull/288) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Skip finished runs in the inbox before copying their summary](https://github.com/agentrail-co/software-factory/pull/287) | Merged |
-| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 5.4k | [Site: the release notes page loads a folded release's notes when it is opened](https://github.com/ardia-browser/ardia/pull/11245) | In review |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Read .factory/ at a revision with one git cat-file --batch](https://github.com/agentrail-co/software-factory/pull/262) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Clamp an execution gate's timeout to what a timer can hold](https://github.com/agentrail-co/software-factory/pull/220) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Listen for the scheduler's stop once, not once per idle poll](https://github.com/agentrail-co/software-factory/pull/219) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Key cached execution results by the runner they ran in](https://github.com/agentrail-co/software-factory/pull/154) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Read .factory/ at the base revision in gate run --base](https://github.com/agentrail-co/software-factory/pull/153) | Merged |
+| [beetlejusse/Bodhi](https://github.com/beetlejusse/Bodhi) · ★ 0 | [Update to the rebuilt live voice interview (deploy the backend first)](https://github.com/beetlejusse/Bodhi/pull/1) | In review |
+| [SOGeKING-NUL/Bodhi](https://github.com/SOGeKING-NUL/Bodhi) · ★ 2 | [Rebuild the live voice interview and modernize the app](https://github.com/SOGeKING-NUL/Bodhi/pull/17) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read a change's files with one git cat-file --batch](https://github.com/agentrail-co/software-factory/pull/357) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read one projection row for a run's view and the active list](https://github.com/agentrail-co/software-factory/pull/289) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Keep one timer handle per coordinator loop in factory up --agents](https://github.com/agentrail-co/software-factory/pull/288) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Skip finished runs in the inbox before copying their summary](https://github.com/agentrail-co/software-factory/pull/287) | Merged |
+| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 5.7k | [Site: the release notes page loads a folded release's notes when it is opened](https://github.com/ardia-browser/ardia/pull/11245) | In review |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read .factory/ at a revision with one git cat-file --batch](https://github.com/agentrail-co/software-factory/pull/262) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Clamp an execution gate's timeout to what a timer can hold](https://github.com/agentrail-co/software-factory/pull/220) | Merged |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Listen for the scheduler's stop once, not once per idle poll](https://github.com/agentrail-co/software-factory/pull/219) | Merged |
 
-[All 21 pull requests →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=pullrequests)
+[All 23 pull requests →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=pullrequests)
 
 | Project | Issue | Status |
 |---|---|---|
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Core crash and restart tests fail on Windows: the test receiver makes a directory with a…](https://github.com/agentrail-co/software-factory/issues/364) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [`factory gate run` prints one line for a failed gate: show the output tail, findings and…](https://github.com/agentrail-co/software-factory/issues/363) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Every command parses the whole budget book, though only budget admission reads it](https://github.com/agentrail-co/software-factory/issues/362) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Team coordinator re-reads and re-writes the whole blob reference ledger for every fact…](https://github.com/agentrail-co/software-factory/issues/324) | Open |
-| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 5.4k | [Site: the release notes page ships all 150 releases in one 871 KB document, and grows…](https://github.com/ardia-browser/ardia/issues/11238) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Scheduler parses the whole budget book for every open run, three times per round](https://github.com/agentrail-co/software-factory/issues/268) | Resolved |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [`/inbox` copies every finished run's summary on each request before skipping it](https://github.com/agentrail-co/software-factory/issues/267) | Resolved |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [`factory up --agents` keeps every fired timer handle: memory grows by one entry per second](https://github.com/agentrail-co/software-factory/issues/266) | Resolved |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Read a change's files with one `git cat-file --batch` instead of two processes per file](https://github.com/agentrail-co/software-factory/issues/263) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 138 | [Read `.factory/` at a revision with one `git cat-file --batch` instead of one process per…](https://github.com/agentrail-co/software-factory/issues/261) | Resolved |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Core crash and restart tests fail on Windows: the test receiver makes a directory with a…](https://github.com/agentrail-co/software-factory/issues/364) | Open |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [`factory gate run` prints one line for a failed gate: show the output tail, findings and…](https://github.com/agentrail-co/software-factory/issues/363) | Open |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Every command parses the whole budget book, though only budget admission reads it](https://github.com/agentrail-co/software-factory/issues/362) | Open |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Team coordinator re-reads and re-writes the whole blob reference ledger for every fact…](https://github.com/agentrail-co/software-factory/issues/324) | Open |
+| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 5.7k | [Site: the release notes page ships all 150 releases in one 871 KB document, and grows…](https://github.com/ardia-browser/ardia/issues/11238) | Open |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Scheduler parses the whole budget book for every open run, three times per round](https://github.com/agentrail-co/software-factory/issues/268) | Resolved |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [`/inbox` copies every finished run's summary on each request before skipping it](https://github.com/agentrail-co/software-factory/issues/267) | Resolved |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [`factory up --agents` keeps every fired timer handle: memory grows by one entry per second](https://github.com/agentrail-co/software-factory/issues/266) | Resolved |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read a change's files with one `git cat-file --batch` instead of two processes per file](https://github.com/agentrail-co/software-factory/issues/263) | Resolved |
+| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read `.factory/` at a revision with one `git cat-file --batch` instead of one process per…](https://github.com/agentrail-co/software-factory/issues/261) | Resolved |
 
 [All 48 issues →](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=issues)
 <!-- OSS:END -->
