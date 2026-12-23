@@ -2,9 +2,9 @@
 
     GITHUB_TOKEN=... python scripts/oss.py
 
-Lists public pull requests and issues by USER in repositories USER does not own,
-created on or after SINCE, leaving out EXCLUDE_ORGS. Only the text between the
-OSS markers in README.md changes.
+Counts USER's merged public pull requests in other people's projects, opened on or
+after SINCE, leaving out EXCLUDE_ORGS and projects under MIN_STARS. Only the text
+between the OSS markers in README.md changes.
 """
 
 from __future__ import annotations
@@ -14,12 +14,14 @@ import os
 import re
 import urllib.parse
 import urllib.request
+from datetime import date
 from pathlib import Path
 
 USER = "Kcodess2807"
 SINCE = "2026-11-01"
 EXCLUDE_ORGS = ["AIGravity"]  # work repositories, not open source
-MAX_ROWS = 10
+MIN_STARS = 100
+MAX_ROWS = 5
 
 README = Path(__file__).resolve().parent.parent / "README.md"
 START, END = "<!-- OSS:START -->", "<!-- OSS:END -->"
@@ -35,15 +37,15 @@ def api(path: str) -> dict:
         return json.load(resp)
 
 
-def query(kind: str) -> str:
+def query() -> str:
     excluded = " ".join(f"-org:{org}" for org in EXCLUDE_ORGS)
-    return f"is:{kind} is:public author:{USER} -user:{USER} {excluded} created:>={SINCE}"
+    return f"is:pr is:merged is:public author:{USER} -user:{USER} {excluded} created:>={SINCE}"
 
 
-def search(kind: str) -> list[dict]:
+def search() -> list[dict]:
     items, page = [], 1
     while True:
-        q = urllib.parse.urlencode({"q": query(kind), "sort": "created", "per_page": 100, "page": page})
+        q = urllib.parse.urlencode({"q": query(), "sort": "created", "per_page": 100, "page": page})
         data = api(f"search/issues?{q}")
         items += data["items"]
         if len(items) >= data["total_count"] or not data["items"] or page == 10:
@@ -58,50 +60,21 @@ def title(text: str, limit: int = 90) -> str:
         short = short[:1].upper() + short[1:]
     if len(short) > limit:
         short = short[:limit].rsplit(" ", 1)[0] + "…"
-    return short.replace("|", "\\|")
-
-
-def stars(n: int) -> str:
-    return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
-
-
-def search_link(kind: str, total: int, noun: str) -> str:
-    if total <= MAX_ROWS:
-        return ""
-    params = {"q": query(kind), "type": "pullrequests" if kind == "pr" else "issues"}
-    return f"[All {total} {noun} →](https://github.com/search?{urllib.parse.urlencode(params)})"
+    return short
 
 
 def render() -> str:
-    prs = [p for p in search("pr") if p["pull_request"]["merged_at"] or p["state"] == "open"]
-    issues = search("issue")
-    repos = {i["repository_url"].split("repos/")[1] for i in prs + issues}
-    star_count = {r: api(f"repos/{r}")["stargazers_count"] for r in repos}
-
-    def row(item: dict, status: str) -> str:
-        repo = item["repository_url"].split("repos/")[1]
-        project = f"[{repo}](https://github.com/{repo}) · ★ {stars(star_count[repo])}"
-        return f"| {project} | [{title(item['title'])}]({item['html_url']}) | {status} |"
-
-    merged = sum(1 for p in prs if p["pull_request"]["merged_at"])
-    top = sorted(repos, key=star_count.get, reverse=True)[:3]
-    lines = [
-        f"**{merged} merged and {len(prs) - merged} open pull requests, plus {len(issues)} issues, "
-        f"across {len(repos)} projects**, including "
-        + ", ".join(f"[{r.split('/')[1]}](https://github.com/{r})" for r in top)
-        + ". Updated daily.",
-        "",
-        "| Project | Pull request | Status |",
-        "|---|---|---|",
-    ]
-    lines += [row(p, "Merged" if p["pull_request"]["merged_at"] else "In review") for p in prs[:MAX_ROWS]]
-    lines += ["", search_link("pr", len(prs), "pull requests"), "",
-              "| Project | Issue | Status |", "|---|---|---|"]
-    for i in issues[:MAX_ROWS]:
-        status = "Open" if i["state"] == "open" else ("Resolved" if i.get("state_reason") == "completed" else "Closed")
-        lines.append(row(i, status))
-    lines += ["", search_link("issue", len(issues), "issues")]
-    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    projects: dict[str, list[dict]] = {}
+    for pr in search():  # newest first
+        projects.setdefault(pr["repository_url"].split("repos/")[1], []).append(pr)
+    known = {r: prs for r, prs in projects.items() if api(f"repos/{r}")["stargazers_count"] >= MIN_STARS}
+    total = sum(map(len, known.values()))
+    lines = [f"{total} merged pull requests in {len(known)} projects since {date.fromisoformat(SINCE):%B %Y}. "
+             "The latest in each:", ""]
+    for repo, prs in list(known.items())[:MAX_ROWS]:
+        merged = f"https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3A{USER}"
+        lines.append(f"- **[{repo}]({merged})** ({len(prs)}): [{title(prs[0]['title'])}]({prs[0]['html_url']})")
+    return "\n".join(lines)
 
 
 def main() -> None:

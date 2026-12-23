@@ -1,97 +1,59 @@
-## Arush Karnatak
+<a href="https://www.arushk.tech">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/hero-dark.svg">
+    <img src="img/hero-light.svg" width="100%" alt="Arush Karnatak, AI engineer at Gravity AI. Beside the name, the sentence I build things and put them live, drawn the way a language model reads it: each word looks back at the ones before, and them points to things.">
+  </picture>
+</a>
 
-AI engineer. I build infrastructure and memory for agents, and I'm now working down the
-stack into inference serving.
+I build things and put them live. By day I'm at [Gravity AI](https://gravity.fast). The rest of the time I make the projects below and work on how language models are served: routing, caching and keeping replies fast.
 
-[Portfolio](https://arushk.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/arush-karnatak-894bb52a1/) · [X](https://x.com/Kcodess) · [Email](mailto:arushkarnatak1881@gmail.com)
+[Portfolio](https://www.arushk.tech) &nbsp; [X](https://x.com/Kcodess) &nbsp; [LinkedIn](https://www.linkedin.com/in/arush-karnatak-894bb52a1/) &nbsp; [Email](mailto:arushkarnatak1881@gmail.com)
 
-## Open source
+<br>
 
-I work mostly on LLM serving and the infrastructure around it: gateways, KV-cache-aware
-routing, and the controllers that run training and inference on Kubernetes.
+<a href="https://github.com/Kcodess2807/graphsight"><img src="img/graphsight.webp" width="100%" alt="Graphsight: a glowing graph of thousands of linked pull requests, issues and files"></a>
+
+**[Graphsight](https://github.com/Kcodess2807/graphsight)** gives coding agents a memory of your project: who changed what, in which pull request, and why. Every fact keeps its source. [Try it in the browser](https://graphsight.vercel.app/demo) or install it from [PyPI](https://pypi.org/project/graphsight-memory/).
+
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://emynum.arushk.tech"><img src="img/emynum.webp" width="100%" alt="emyNum's website: glowing green sound waves shaped like mountains"></a>
+<br><b><a href="https://emynum.arushk.tech">emyNum</a></b><br>
+Can a phone call tell the GPU what to remember, so the AI answers sooner? Research in progress.
+</td>
+<td width="50%" valign="top">
+<a href="https://paperpg.arushk.tech"><img src="img/paper-playground.webp" width="100%" alt="Paper Playground: a sentence laid out in blocks, with lines asking what the word it refers to"></a>
+<br><b><a href="https://paperpg.arushk.tech">Paper Playground</a></b><br>
+Walk inside AI research papers in 3D, and train small networks in your browser.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://saadho.arushk.tech"><img src="img/saadho.webp" width="100%" alt="Saadho's website: 100+ tabs open, zero plan"></a>
+<br><b><a href="https://saadho.arushk.tech">Saadho</a></b><br>
+A day-by-day plan for your AI/ML interview, with a voice room to practise in.
+</td>
+<td width="50%" valign="top">
+<a href="https://gta-delhi-theta.vercel.app"><img src="img/gta-delhi.webp" width="100%" alt="GTA Delhi's title screen: a delivery rider in front of India Gate at dusk"></a>
+<br><b><a href="https://gta-delhi-theta.vercel.app">GTA Delhi</a></b><br>
+An open-world game on real Delhi streets, in the browser. Built with friends.
+</td>
+</tr>
+</table>
+
+Smaller ones: [venvctl](https://github.com/Kcodess2807/venvctl), one command for Python environments on Windows, and [SmartFlow](https://github.com/Kcodess2807/SMARTFLOW), traffic lights that learn.
+
+<br>
+
+## In other people's code
 
 <!-- OSS:START -->
-**18 merged and 5 open pull requests, plus 48 issues, across 21 projects**, including [vllm](https://github.com/vllm-project/vllm), [nuclei](https://github.com/projectdiscovery/nuclei), [jaeger](https://github.com/jaegertracing/jaeger). Updated daily.
+17 merged pull requests in 3 projects since November 2026. The latest in each:
 
-| Project | Pull request | Status |
-|---|---|---|
-| [beetlejusse/Bodhi](https://github.com/beetlejusse/Bodhi) · ★ 0 | [Update to the rebuilt live voice interview (deploy the backend first)](https://github.com/beetlejusse/Bodhi/pull/1) | In review |
-| [SOGeKING-NUL/Bodhi](https://github.com/SOGeKING-NUL/Bodhi) · ★ 2 | [Rebuild the live voice interview and modernize the app](https://github.com/SOGeKING-NUL/Bodhi/pull/17) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read a change's files with one git cat-file --batch](https://github.com/agentrail-co/software-factory/pull/357) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read one projection row for a run's view and the active list](https://github.com/agentrail-co/software-factory/pull/289) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Keep one timer handle per coordinator loop in factory up --agents](https://github.com/agentrail-co/software-factory/pull/288) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Skip finished runs in the inbox before copying their summary](https://github.com/agentrail-co/software-factory/pull/287) | Merged |
-| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 5.7k | [Site: the release notes page loads a folded release's notes when it is opened](https://github.com/ardia-browser/ardia/pull/11245) | In review |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read .factory/ at a revision with one git cat-file --batch](https://github.com/agentrail-co/software-factory/pull/262) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Clamp an execution gate's timeout to what a timer can hold](https://github.com/agentrail-co/software-factory/pull/220) | Merged |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Listen for the scheduler's stop once, not once per idle poll](https://github.com/agentrail-co/software-factory/pull/219) | Merged |
-
-[All 23 pull requests →](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=pullrequests)
-
-| Project | Issue | Status |
-|---|---|---|
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Core crash and restart tests fail on Windows: the test receiver makes a directory with a…](https://github.com/agentrail-co/software-factory/issues/364) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [`factory gate run` prints one line for a failed gate: show the output tail, findings and…](https://github.com/agentrail-co/software-factory/issues/363) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Every command parses the whole budget book, though only budget admission reads it](https://github.com/agentrail-co/software-factory/issues/362) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Team coordinator re-reads and re-writes the whole blob reference ledger for every fact…](https://github.com/agentrail-co/software-factory/issues/324) | Open |
-| [ardia-browser/ardia](https://github.com/ardia-browser/ardia) · ★ 5.7k | [Site: the release notes page ships all 150 releases in one 871 KB document, and grows…](https://github.com/ardia-browser/ardia/issues/11238) | Open |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Scheduler parses the whole budget book for every open run, three times per round](https://github.com/agentrail-co/software-factory/issues/268) | Resolved |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [`/inbox` copies every finished run's summary on each request before skipping it](https://github.com/agentrail-co/software-factory/issues/267) | Resolved |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [`factory up --agents` keeps every fired timer handle: memory grows by one entry per second](https://github.com/agentrail-co/software-factory/issues/266) | Resolved |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read a change's files with one `git cat-file --batch` instead of two processes per file](https://github.com/agentrail-co/software-factory/issues/263) | Resolved |
-| [agentrail-co/software-factory](https://github.com/agentrail-co/software-factory) · ★ 139 | [Read `.factory/` at a revision with one `git cat-file --batch` instead of one process per…](https://github.com/agentrail-co/software-factory/issues/261) | Resolved |
-
-[All 48 issues →](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3AKcodess2807+-user%3AKcodess2807+-org%3AAIGravity+created%3A%3E%3D2026-11-01&type=issues)
+- **[agentrail-co/software-factory](https://github.com/agentrail-co/software-factory/pulls?q=is%3Apr+is%3Amerged+author%3AKcodess2807)** (10): [Read a change's files with one git cat-file --batch](https://github.com/agentrail-co/software-factory/pull/357)
+- **[vllm-project/aibrix](https://github.com/vllm-project/aibrix/pulls?q=is%3Apr+is%3Amerged+author%3AKcodess2807)** (6): [Retry Envoy's local reply in the concurrent ModelAdapter e2e wait](https://github.com/vllm-project/aibrix/pull/3850)
+- **[kgateway-dev/kgateway](https://github.com/kgateway-dev/kgateway/pulls?q=is%3Apr+is%3Amerged+author%3AKcodess2807)** (1): [Sort ext auth headersToAdd keys](https://github.com/kgateway-dev/kgateway/pull/15177)
 <!-- OSS:END -->
-
-## Projects
-
-**[Graphsight](https://github.com/Kcodess2807/graphsight)**: project memory for coding agents.
-Turns a repo's GitHub history into a typed graph, then lets an agent add the team facts
-GitHub doesn't hold. Facts can be corrected or retracted, every fact keeps its source, and a
-tracer shows what the agent retrieved and what it used. On a pre-registered eval graded by
-exact match: no memory 5/22, episodic memory 14/22, graph memory 16/22.
-`Python` `LadybugDB` `LangGraph` `MCP` `FastAPI` `React`
-· [PyPI](https://pypi.org/project/graphsight/) · [Site](https://trace-rag.vercel.app/) · [Eval](https://github.com/Kcodess2807/graphsight/tree/main/backend/eval)
-
-**[Saadho](https://saadho.arushk.tech)**: AI/ML interview prep, day by day. Live in production.
-Give it a role, an interview date and your daily hours, and it builds the plan: 300+ vetted
-resources in prerequisite order, interview guides for 200+ companies, and a voice practice
-room with four AI colleagues that ends in a scorecard quoting your own words.
-`Next.js` `Supabase` `LLM agents` `Realtime voice`
-
-| Project | What it is |
-|---|---|
-| [SmartFlow](https://github.com/Kcodess2807/SMARTFLOW) | RL traffic-signal control in SUMO. About 55% less average waiting time than a fixed-time controller; extends to a multi-agent 2x2 grid with emergency-vehicle preemption. |
-| [Bodhi](https://github.com/Kcodess2807/Bodhi) | Voice-first mock interviewer: adaptive pipeline, RAG over 10K+ chunks, real-time proctoring. |
-| [PADHO](https://github.com/Kcodess2807/PADHO) | Hierarchical agent orchestration with RAG, in plain Python with no framework. |
-| [venvctl](https://github.com/Kcodess2807/venvctl) | Single-binary Windows CLI for Python virtual environments across PowerShell, CMD and Git Bash. Go. |
-| [ReAct-CLI](https://github.com/Kcodess2807/ReaAct-CLI) | A small command-line ReAct loop: reason, act, observe. |
-
-## Currently learning: inference
-
-How a model is actually served: batching, KV-cache management, quantization and scheduling.
-I'm reading [vLLM](https://github.com/vllm-project/vllm), [SGLang](https://github.com/sgl-project/sglang)
-and [llama.cpp](https://github.com/ggml-org/llama.cpp), building a small engine with
-[tiny-llm](https://github.com/skyzh/tiny-llm), and keeping notes in
-[inference-engineering0to100](https://github.com/Kcodess2807/inference-engineering0to100).
-
-## Skills
-
-| | |
-|---|---|
-| Languages | Python, TypeScript, Go, SQL |
-| Agents and LLMs | LangGraph, MCP, RAG, tool-using agents, evals, realtime voice |
-| ML | PyTorch, YOLOv8, reinforcement learning (PPO, DQN) |
-| Backend and infra | FastAPI, Next.js, React, Supabase, Postgres and pgvector, Docker, Envoy, GCP |
-
-## Background
-
-- Built ML pipelines processing 10,000+ aerial images a day at Kanchan Drones.
-- Built a real-time exam-proctoring system holding sub-200ms latency on GCP.
-- Shipped a policy-aware RAG chatbot that answers in under a second.
-- Taught an 8-week NLP course to 20+ students.
-
-## Activity
-
-<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution graph of the past year." width="100%"/>
